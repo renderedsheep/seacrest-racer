@@ -49,7 +49,7 @@ Seacrest Racer is a love letter to mid-90s arcade racers, running on a stock 16-
 |---|---|
 | [`dist/seacrest_racer.md`](dist/seacrest_racer.md) | The game: a 256 KB cartridge ROM |
 | [`dist/seacrest_devkit.html`](dist/seacrest_devkit.html) | The no-code SDK (track and car editor) |
-| [`seacrest_game-manual.pdf`](seacrest_game-manual.pdf) | The 12-page instruction manual |
+| [`seacrest_game-manual.pdf`](seacrest_game-manual.pdf) | The 13-page instruction manual |
 | [`seacrest_box-cover.pdf`](seacrest_box-cover.pdf) | Printable box cover insert ([see below](#box-art)) |
 
 **In an emulator:** load `seacrest_racer.md` in any accurate emulator. It's tested in **Genesis Plus GX**, which is also the RetroArch / RetroPie core `lr-genesis-plus-gx`. BlastEm and Kega Fusion should work too.
