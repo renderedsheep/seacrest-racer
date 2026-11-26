@@ -229,6 +229,11 @@ Noncommercial licenses are *source-available*, not *open source* in the OSI sens
 
 All game art, music, code and level data are original to this project. The title logo was lettered with Racing Sans One and Russo One, and the manual is set in IBM Plex; all are under the SIL Open Font License.
 
-**AI assistance.** This project was made with the help of Claude, an AI model by Anthropic. Claude was used to generate the 68000 C and assembly code and the documentation, and to help reverse-engineer and understand the Sega Genesis / Mega Drive hardware. Game design, art direction and testing are by Fernand Gouveia
+**Credits.** Game design, art direction and testing: Fernand Gouveia / PlayableFX.com. Seacrest Racer was developed using AI-assisted tools. Every feature went through many iterations of testing and revision, and AI was used to streamline time-intensive operations, such as:
+
+- Writing and/or translating game code in 68000 assembly.
+- Code optimization to ensure the game performs at peak framerates and that its assets fit into the console's video memory.
+- Creating scripts and tools that streamline the generation of art, music, sound and track data that conform to the Genesis's (Mega Drive's) limits (16-color palettes drawn from just 512 possible colors), including splitting and sharing tile budgets across roads, cars, dashboard and roadside scenery.
+- Setting up an automated emulator test that played the game and captured screenshots, video and audio for finding bugs.
 
 <sub>Seacrest Racer is an independent fan homage to 1990s arcade racers. It is not affiliated with, endorsed by or connected to Sega, Bandai Namco or any other publisher. Sega, Genesis and Mega Drive are trademarks of Sega Corporation.</sub>
