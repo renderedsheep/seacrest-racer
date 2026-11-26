@@ -48,7 +48,7 @@ Seacrest Racer is a love letter to mid-90s arcade racers, running on a stock 16-
 | File | What it is |
 |---|---|
 | [`dist/seacrest_racer.md`](dist/seacrest_racer.md) | The game: a 256 KB cartridge ROM |
-| [`dist/seacrest_devkit.html`](dist/seacrest_devkit.html) | The no-code SDK (track and car editor) |
+| [Seacrest Racer Dev Kit](http://playablefx.com/games/seacresteditor.htm) | The no-code SDK (track and car editor), always the latest version. An offline copy is in [`dist/seacrest_devkit.html`](dist/seacrest_devkit.html). |
 | [`seacrest_game-manual.pdf`](seacrest_game-manual.pdf) | The 13-page instruction manual |
 | [`seacrest_box-cover.pdf`](seacrest_box-cover.pdf) | Printable box cover insert ([see below](#box-art)) |
 
@@ -97,7 +97,7 @@ The Seacrest Racer Dev Kit is a **no-code software development kit**. It's one s
 
 ### Open it
 
-1. Download [`dist/seacrest_devkit.html`](dist/seacrest_devkit.html) and open it in Chrome, Firefox or Edge. It works offline.
+1. Open the dev kit at **[playablefx.com/games/seacresteditor.htm](http://playablefx.com/games/seacresteditor.htm)** in Chrome, Firefox or Edge. That's always the latest version. For offline use, a copy is also in [`dist/seacrest_devkit.html`](dist/seacrest_devkit.html).
 2. It starts with the built-in cartridge loaded. To edit another one, click **Open ROM…** and pick a `.md` file.
 3. Click **Save ROM** when you're done. The new cartridge goes to your downloads folder.
 
@@ -229,11 +229,11 @@ Noncommercial licenses are *source-available*, not *open source* in the OSI sens
 
 All game art, music, code and level data are original to this project. The title logo was lettered with Racing Sans One and Russo One, and the manual is set in IBM Plex; all are under the SIL Open Font License.
 
-**Credits.** Game design, art direction and testing: Fernand Gouveia / PlayableFX.com. Seacrest Racer was developed using AI-assisted tools. Every feature went through many iterations of testing and revision, and AI was used to streamline time-intensive operations, such as:
+**Credits.** Game design, art and testing: Fernand Gouveia / PlayableFX.com. Seacrest Racer was developed with the help of AI-assisted tools. Every feature went through many iterations of testing and revision, and AI was used to streamline time-intensive operations, such as:
 
-- Writing and/or translating game code in 68000 assembly.
+- Writing and/or translating game code to 68000 assembly.
 - Code optimization to ensure the game performs at peak framerates and that its assets fit into the console's video memory.
-- Creating scripts and tools that streamline the generation of art, music, sound and track data that conform to the Genesis's (Mega Drive's) limits (16-color palettes drawn from just 512 possible colors), including splitting and sharing tile budgets across roads, cars, dashboard and roadside scenery.
-- Setting up an automated emulator test that played the game and captured screenshots, video and audio for finding bugs.
+- Creating scripts and tools that streamline the formatting of art, music, sound and track data to conform to the Genesis's (Mega Drive's) limits (16-color palettes drawn from just 512 possible colors), including splitting and sharing tile budgets across roads, cars, dashboard and roadside scenery.
+- Setting up automated emulator tests that played the game and captured screenshots, video and audio to assist in debugging.
 
 <sub>Seacrest Racer is an independent fan homage to 1990s arcade racers. It is not affiliated with, endorsed by or connected to Sega, Bandai Namco or any other publisher. Sega, Genesis and Mega Drive are trademarks of Sega Corporation.</sub>
